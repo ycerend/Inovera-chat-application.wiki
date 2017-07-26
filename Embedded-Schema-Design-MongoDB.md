@@ -1,0 +1,1 @@
+Schema Design can be accessed from [here](https://github.com/ycerend/Inovera-chat-application/blob/master/data-model.json).
